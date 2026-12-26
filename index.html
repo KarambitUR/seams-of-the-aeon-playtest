@@ -112,13 +112,12 @@
       }
       #fs-btn {
         position: fixed;
-        bottom: 10px;
-        left: 50%;
-        transform: translateX(-50%);
+        top: 52px;
+        left: 12px;
         z-index: 12;
-        background: rgba(22, 24, 30, 0.65);
+        background: rgba(22, 24, 30, 0.72);
         color: #d8d4ca;
-        border: 1px solid rgba(255, 255, 255, 0.18);
+        border: 1px solid rgba(255, 255, 255, 0.22);
         border-radius: 8px;
         padding: 4px 10px;
         font-size: 11px;
@@ -146,7 +145,7 @@
 
     <button id="fs-btn" type="button" aria-label="Fullscreen" title="Fullscreen">⛶</button>
 
-    <script src="Build/WebGL_QA_FreeRoam.loader.js?v=17"></script>
+    <script src="Build/WebGL_QA_FreeRoam.loader.js?v=18"></script>
     <script>
       const canvas = document.getElementById("unity-canvas");
       const overlay = document.getElementById("loader-overlay");
@@ -182,13 +181,13 @@
 
       const config = {
         arguments: [],
-        dataUrl: "Build/WebGL_QA_FreeRoam.data.unityweb?v=17",
-        frameworkUrl: "Build/WebGL_QA_FreeRoam.framework.js.unityweb?v=17",
-        codeUrl: "Build/WebGL_QA_FreeRoam.wasm.unityweb?v=17",
+        dataUrl: "Build/WebGL_QA_FreeRoam.data.unityweb?v=18",
+        frameworkUrl: "Build/WebGL_QA_FreeRoam.framework.js.unityweb?v=18",
+        codeUrl: "Build/WebGL_QA_FreeRoam.wasm.unityweb?v=18",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "AshesOfTruth",
         productName: "Seams of the Aeon (Free-Roam Web)",
-        productVersion: "2.8",
+        productVersion: "2.9",
         matchWebGLToCanvasSize: true,
         devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
       };
