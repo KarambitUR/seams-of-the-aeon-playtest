@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
-    <title>Seams of the Aeon · Шви Еону — Free-Roam Playtest</title>
+    <title>Seams of the Aeon · Шви Еону</title>
     <style>
       html, body {
         width: 100%;
@@ -133,7 +133,7 @@
 
     <div id="loader-overlay">
       <div id="loader-title">SEAMS OF THE AEON · ШВИ ЕОНУ</div>
-      <div id="loader-sub">Free-Roam Playtest (all 61 locations &amp; 14 cutscenes unlocked).<br>Rotate your phone horizontally for the best view.</div>
+      <div id="loader-sub">Story Edition — 61 locations, 14 cutscenes &amp; full progression.<br>Rotate your phone horizontally for the best view.</div>
       <div id="bar-wrap"><div id="bar-fill"></div></div>
       <div id="loader-pct">Loading... 0%</div>
     </div>
@@ -145,7 +145,7 @@
 
     <button id="fs-btn" type="button" aria-label="Fullscreen" title="Fullscreen">⛶</button>
 
-    <script src="Build/WebGL_QA_FreeRoam.loader.js?v=28"></script>
+    <script src="Build/WebGL_Release.loader.js?v=29"></script>
     <script>
       const canvas = document.getElementById("unity-canvas");
       const overlay = document.getElementById("loader-overlay");
@@ -156,7 +156,7 @@
       const fsBtn = document.getElementById("fs-btn");
       const isUkBrowser = /^uk/i.test(navigator.language || "");
       if (isUkBrowser) {
-        loaderSub.innerHTML = "Free-Roam версія для тестування (відкрито всі 61 локацію та 14 катсцен).<br>Для комфортної гри поверніть телефон горизонтально.";
+        loaderSub.innerHTML = "Повна сюжетна версія (61 локація, 14 катсцен, повне проходження).<br>Для комфортної гри поверніть телефон горизонтально.";
         pctText.textContent = "Завантаження... 0%";
       }
 
@@ -181,13 +181,13 @@
 
       const config = {
         arguments: [],
-        dataUrl: "Build/WebGL_QA_FreeRoam.data.unityweb?v=28",
-        frameworkUrl: "Build/WebGL_QA_FreeRoam.framework.js.unityweb?v=28",
-        codeUrl: "Build/WebGL_QA_FreeRoam.wasm.unityweb?v=28",
+        dataUrl: "Build/WebGL_Release.data.unityweb?v=29",
+        frameworkUrl: "Build/WebGL_Release.framework.js.unityweb?v=29",
+        codeUrl: "Build/WebGL_Release.wasm.unityweb?v=29",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "AshesOfTruth",
-        productName: "Seams of the Aeon (Free-Roam Web)",
-        productVersion: "2.19",
+        productName: "Seams of the Aeon",
+        productVersion: "2.20",
         matchWebGLToCanvasSize: true,
         devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
       };
